@@ -48,7 +48,7 @@ Add this to your MCP client configuration (e.g., Claude Desktop) for local devel
   "mcpServers": {
     "postgres": {
       "command": "node",
-      "args": ["c:\\Users\\eappran\\CascadeProjects\\mcp-postgres-server\\bin\\mcp-server-postgres.js"],
+      "args": ["c:\\Users\\CascadeProjects\\mcp-postgres-server\\bin\\mcp-server-postgres.js"],
       "env": {
         "POSTGRES_USER": "pguser",
         "POSTGRES_HOST": "localhost",
@@ -118,8 +118,3 @@ npm test
 npm run test-postgres
 ```
 
-## Configuration Files
-
-- `postgres-config.example.json` - Example PostgreSQL configuration
-- `claude-desktop-config.example.json` - Example MCP client configuration
-- `postgres-mcp-server.env.example` - Example environment variables
